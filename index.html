@@ -1,4 +1,4 @@
-<!doctype html><html lang="es-AR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="AST Digital: gestión de seguridad industrial en campo."><title>AST Digital | AxDesarrollos</title><style>*{box-sizing:border-box}body{margin:0;font:17px system-ui;color:#14251e;background:#f5f8f6}header,section,footer{padding:clamp(24px,6vw,90px) max(6vw,calc((100vw - 1120px)/2))}header{background:#10251d;color:white;padding-top:24px;padding-bottom:70px}nav{display:flex;justify-content:space-between;align-items:center;gap:12px}nav a{color:white}strong span,.accent{color:#58df98}h1{font-size:clamp(40px,7vw,80px);line-height:1.03;letter-spacing:-.05em;margin:32px 0 20px}h2{font-size:clamp(28px,4vw,44px);letter-spacing:-.03em}p{line-height:1.65;max-width:680px}.button{display:inline-block;background:#008b43;color:white;padding:15px 23px;border-radius:9px;text-decoration:none;font-weight:700;margin:8px 8px 8px 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}.tile{background:white;border:1px solid #dce6df;padding:25px;border-radius:14px}.tile b{color:#008b43;font-size:24px}.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));align-items:center;gap:35px}footer{background:#10251d;color:white}footer a{color:#58df98}label{display:block;margin:12px 0}input,textarea{width:100%;max-width:600px;padding:12px;border:1px solid #aabbb0;border-radius:8px;font:inherit}button{border:0;cursor:pointer;font:inherit}html{scroll-behavior:smooth}
+<!doctype html><html lang="es-AR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="AST Digital: gestión de seguridad en campo, firmas, historial de AST y acceso según el rol."><title>AST Digital | AxDesarrollos</title><style>*{box-sizing:border-box}body{margin:0;font:17px system-ui;color:#14251e;background:#f5f8f6}header,section,footer{padding:clamp(24px,6vw,90px) max(6vw,calc((100vw - 1120px)/2))}header{background:#10251d;color:white;padding-top:24px;padding-bottom:70px}nav{display:flex;justify-content:space-between;align-items:center;gap:12px}nav a{color:white}strong span,.accent{color:#58df98}h1{font-size:clamp(40px,7vw,80px);line-height:1.03;letter-spacing:-.05em;margin:32px 0 20px}h2{font-size:clamp(28px,4vw,44px);letter-spacing:-.03em}p{line-height:1.65;max-width:680px}.button{display:inline-block;background:#008b43;color:white;padding:15px 23px;border-radius:9px;text-decoration:none;font-weight:700;margin:8px 8px 8px 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}.tile{background:white;border:1px solid #dce6df;padding:25px;border-radius:14px}.tile b{color:#008b43;font-size:24px}.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));align-items:center;gap:35px}footer{background:#10251d;color:white}footer a{color:#58df98}label{display:block;margin:12px 0}input,textarea{width:100%;max-width:600px;padding:12px;border:1px solid #aabbb0;border-radius:8px;font:inherit}button{border:0;cursor:pointer;font:inherit}html{scroll-behavior:smooth}
 nav .nav-links{display:flex;justify-content:flex-end;flex-wrap:wrap;gap:.55rem 1rem}
 #capturas{background:#e9f2ec;border-block:1px solid #d3e2d8;scroll-margin-top:1rem}
 #capturas h2{margin:.4rem 0 .75rem}
@@ -60,8 +60,67 @@ nav .nav-links{display:flex;justify-content:flex-end;flex-wrap:wrap;gap:.55rem 1
   .contact-card input,.contact-card textarea{padding-inline:9px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style></head><body><header class="masthead"><img class="plant-backdrop" src="media/planta-ductos.webp" srcset="media/planta-ductos-800.webp 800w, media/planta-ductos.webp 1536w" sizes="100vw" alt="" fetchpriority="high" decoding="async"><nav><strong>AST <span>DIGITAL</span></strong><div class="nav-links"><a href="#capturas">Ver capturas</a><a href="#contacto">Contacto</a></div></nav>
+
+/* Contenido de producto: usa la misma paleta y el mismo ritmo visual. */
+.product-section h2{margin:.4rem 0 .75rem}
+.product-section .grid{margin-top:1.35rem}
+.product-section .tile h3{margin:.4rem 0}
+.product-section .tile p{margin:.45rem 0 0}
+.product-section .tile{min-width:0}
+#historial{background:#e9f2ec;border-block:1px solid #d3e2d8}
+.archive-story{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(20px,5vw,52px);align-items:center}
+.archive-example{padding:clamp(20px,3vw,34px)}
+.archive-example dl{margin:1rem 0 0}
+.archive-example dl div{padding:.65rem 0;border-top:1px solid #dce6df}
+.archive-example dt{font-weight:750}
+.archive-example dd{margin:.25rem 0 0;line-height:1.45}
+.product-note{padding:.85rem 1.15rem;border-left:3px solid #008b43;background:#f0f6f2;border-radius:0 8px 8px 0;margin:1.25rem 0 0;max-width:unset}
+@media(max-width:760px){.archive-story{grid-template-columns:minmax(0,1fr)}}
+</style></head><body><header class="masthead"><img class="plant-backdrop" src="media/planta-ductos.webp" srcset="media/planta-ductos-800.webp 800w, media/planta-ductos.webp 1536w" sizes="100vw" alt="" fetchpriority="high" decoding="async"><nav><strong>AST <span>DIGITAL</span></strong><div class="nav-links"><a href="#como-funciona">Cómo funciona</a><a href="#capturas">Ver capturas</a><a href="#contacto">Contacto</a></div></nav>
 <div class="hero"><div class="hero-copy"><p class="hero-kicker">TECNOLOGÍA PARA SEGURIDAD INDUSTRIAL</p><h1>Menos papeles.<br>Más control.<br><span class="accent">Más seguridad.</span></h1><p class="hero-summary">Digitalizá los Análisis de Seguridad en el Trabajo. Organizá los riesgos, las medidas preventivas y las firmas de tu cuadrilla antes de trabajar en ductos, excavaciones o con maquinaria pesada.</p><div class="hero-actions"><a class="button" href="#contacto">Solicitar demostración</a><a class="button secondary" href="#funciones">Conocer la plataforma</a></div></div></div><small class="industry-note">Imagen ilustrativa</small></header><main><section id="funciones"><h2>La seguridad en un solo lugar</h2><div class="grid"><article class="tile"><b>01</b><h3>AST digitales</h3><p>Registrá tareas, riesgos y medidas preventivas desde el campo.</p></article><article class="tile"><b>02</b><h3>Trabajo sin conexión</h3><p>Prepará documentación en zonas con conectividad limitada.</p></article><article class="tile"><b>03</b><h3>Registro de firmas</h3><p>Registrá conformidades en pantalla.</p></article><article class="tile"><b>04</b><h3>Permisos y habilitaciones</h3><p>Organizá los requisitos de cada fase.</p></article><article class="tile"><b>05</b><h3>Documentación PDF</h3><p>Generá documentos para revisión y archivo.</p></article><article class="tile"><b>06</b><h3>Trazabilidad</h3><p>Consultá el historial documental.</p></article></div></section>
+
+<section id="como-funciona" class="product-section" aria-labelledby="flujo-titulo">
+  <div class="demo-kicker">De la planificación al cierre</div>
+  <h2 id="flujo-titulo">Así se usa AST Digital en obra</h2>
+  <p>Un Análisis de Seguridad en el Trabajo (AST) deja por escrito qué se va a hacer, qué riesgos tiene la tarea y qué medidas debe tomar la cuadrilla. La app ordena ese proceso y reúne en el mismo registro lo que pasó durante la jornada.</p>
+  <div class="grid">
+    <article class="tile"><b>01</b><h3>Prepará la jornada</h3><p>Elegí la fase y una plantilla aprobada. Seleccioná la cuadrilla y registrá las tareas, los riesgos, las medidas preventivas y los permisos o habilitaciones que correspondan.</p></article>
+    <article class="tile"><b>02</b><h3>Registrá el inicio</h3><p>Tomá las firmas de inicio del personal y del responsable que corresponda, supervisor o capataz. El panel distingue los AST pendientes, habilitados y cerrados.</p></article>
+    <article class="tile"><b>03</b><h3>Dejá constancia en campo</h3><p>El prevencionista puede registrar su visita y verificación. Si no hay señal, podés registrar las operaciones permitidas desde una fase preparada con conexión y ver qué queda por sincronizar.</p></article>
+    <article class="tile"><b>04</b><h3>Cerrá y consultá</h3><p>Reuní las firmas de cierre de la cuadrilla y cerrá el AST. El registro queda disponible para consulta y, cuando corresponde, para exportación en PDF.</p></article>
+  </div>
+</section>
+<section id="historial" class="product-section" aria-labelledby="historial-titulo">
+  <div class="archive-story">
+    <div>
+      <div class="demo-kicker">Historial de obra</div>
+      <h2 id="historial-titulo">Encontrá un AST de una jornada anterior</h2>
+      <p>Buscá en el historial por tarea, fase o número de AST y filtrá por estado. Al abrir el registro, podés ver la fecha de la jornada, qué personas integraban la cuadrilla, qué firmas se registraron y si hubo una verificación del prevencionista.</p>
+      <p>El AST conserva el equipo registrado ese día aunque, más adelante, alguien cambie de cuadrilla o de fase. Las plantillas aprobadas quedan en una biblioteca aparte para usarlas en nuevas jornadas.</p>
+      <p><strong>Conservación:</strong> en la versión actual, los AST cerrados se guardan durante 60 días desde el cierre. Si tu empresa necesita conservarlos más tiempo, revisamos ese requisito antes de implementar.</p>
+    </div>
+    <article class="tile archive-example" aria-labelledby="ejemplo-titulo">
+      <div class="demo-kicker">Ejemplo con datos ficticios</div>
+      <h3 id="ejemplo-titulo">¿Quién trabajó en ese cruce?</h3>
+      <dl>
+        <div><dt>Buscá «Cruce de ducto»</dt><dd>Elegí la fase y filtrá por AST cerrados.</dd></div>
+        <div><dt>Abrí el registro de esa jornada</dt><dd>Revisá la lista de integrantes y sus firmas de inicio y cierre.</dd></div>
+        <div><dt>Consultá la verificación</dt><dd>Si el prevencionista registró una visita, podés verla en el mismo AST.</dd></div>
+      </dl>
+    </article>
+  </div>
+</section>
+<section id="seguridad" class="product-section" aria-labelledby="seguridad-titulo">
+  <div class="demo-kicker">Accesos y trazabilidad</div>
+  <h2 id="seguridad-titulo">Cada persona accede según su función</h2>
+  <p>Las cuentas son personales. La aplicación controla qué registros puede consultar cada usuario y qué operaciones tiene permiso de hacer según su rol y su alcance en el proyecto.</p>
+  <div class="grid">
+    <article class="tile"><h3>Permisos por rol</h3><p>El apuntador organiza los AST y reúne firmas en las fases asignadas. Los responsables registran su conformidad y el prevencionista deja constancia de su verificación.</p></article>
+    <article class="tile"><h3>Registro de firmas</h3><p>Se identifica a cada firmante y quién registró la firma. Las firmas registradas no se sobrescriben y las nuevas inspecciones quedan como registros separados.</p></article>
+    <article class="tile"><h3>Revisión al sincronizar</h3><p>Al recuperar señal, el servidor vuelve a verificar los permisos. Si una operación entra en conflicto, la app la marca para revisión en vez de sobrescribir un registro existente.</p></article>
+  </div>
+  <p class="product-note">Antes de implementar, definimos con tu empresa el uso de los dispositivos, el respaldo, la conservación de los datos y la aceptación de las firmas en pantalla. La app complementa los procedimientos de seguridad de la obra.</p>
+</section>
 <section id="capturas" aria-labelledby="capturas-titulo">
   <div class="demo-kicker">Demo con datos ficticios</div>
   <h2 id="capturas-titulo">Conocé AST Digital en PC</h2>
